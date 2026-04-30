@@ -3,7 +3,7 @@ import { hc } from "hono/client";
 
 
 
-const BASE_URL ="https://marathon-sit-25.vercel.app/"
+const BASE_URL ="https://marathon-17-sit.vercel.app/"
 
 const client = hc<ApiType>(BASE_URL);
 
